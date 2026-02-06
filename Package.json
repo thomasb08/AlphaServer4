@@ -1,0 +1,17 @@
+{
+  "name": "alpha-net-server",
+  "version": "1.0.0",
+  "description": "Server Node.js per Alpha NET Z con massimo 4 giocatori",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.13.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
